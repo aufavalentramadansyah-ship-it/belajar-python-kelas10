@@ -1,2 +1,4 @@
 # belajar-python-kelas10
-Kumpulan latihan dasar Python dan proyek mini sistem kas MPK.
+Repository ini berisi dokumentasi perjalanan latihan pemrograman dasar Python dari nol.
+# Daftar Program
+* `minggu1 kas.py` : Kalkulator sederhana untuk menghitung sisa saldo kas MPK dan mengecek status keamanan dana (Defisit, Waspada, Aman).
